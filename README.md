@@ -10,6 +10,8 @@ The R scripts are numbered in the order of execution within the "scripts" folder
 
 **IMPORTANT:** The directory paths and initial input filenames used in the scripts are configured for local settings on Ubuntu 22.04 and 24.04 LTS. Ensure that you update these paths as needed for your specific computing environment.
 
+- **`summarize_combined_modified_peptide.R`** — generates the site-level (`combined_modified_peptide`) supplemental table for the SRC experiment (its per-kinase counterpart is `scripts_perKinase/summarize_combined_modified_peptide_FYN_HCK.R`).
+
 ## HCK and FYN activation-loop variants
 
 In response to reviewer requests to test whether activation-loop shortening generalizes beyond SRC, we generated the structurally equivalent A-loop deletion variants in two additional SRC-family kinases, HCK and FYN (HCK-Del and FYN-Del), and profiled their cellular signaling by phosphoproteomics in HEK293T cells. The corresponding scripts and data are provided in the **`scripts_perKinase`** and **`data_perKinase`** folders, which mirror the layout and execution order of the main SRC `scripts`/`data` folders.
